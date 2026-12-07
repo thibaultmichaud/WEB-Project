@@ -5,7 +5,7 @@ Open `index.html` in a web browser.
 Project structure
 ```
 index.html
-css/styles.css
+styles.css
 js/main.js                         -> creates the Vue app (cart, premium)
 js/components/ProductDisplay.js    -> product page component
 js/components/ReviewForm.js        -> review form component
