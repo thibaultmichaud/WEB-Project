@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Vue.js - Porsche 911 GT3 RS</title>
+</head>
+
+<body>
+    <div class="wrapper">
+        <header id="top">
+            <p class="header-tag">Vue.js Framework</p>
+            <h1>Vue Demo Application</h1>
+        </header>
+
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#top">Home</a></li>
+                <li><a href="#product">Cars</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <main id="app" class="main-content">
+            <product-display
+                :premium="premium"
+                :cart="cart"
+                @add-to-cart="updateCart"
+                @remove-from-cart="removeFromCart">
+            </product-display>
+        </main>
+
+        <aside class="main-sidebar">
+            <dl>
+                <dt>Approachable</dt>
+                <dd>Builds on top of standard HTML, CSS and JavaScript.</dd>
+                <dt>Performant</dt>
+                <dd>Truly reactive, compiler-optimized rendering system.</dd>
+                <dt>Versatile</dt>
+                <dd>An incrementally adoptable ecosystem.</dd>
+            </dl>
+
+            <section id="contact" class="contact">
+                <h3>Contact</h3>
+                <p>contact@showroom.example</p>
+                <p>Mon - Fri, 9am - 6pm</p>
+            </section>
+
+            <section class="credits">
+                <h3>Photo credits</h3>
+                <p>Wikimedia Commons: Mustang Joe (CC0), Y.Leclercq, Alexander Migl, MrWalkr (CC BY-SA 4.0)</p>
+            </section>
+        </aside>
+
+        <footer>&copy; <span id="year"></span> - Vue.js Car Showroom Demo</footer>
+    </div>
+
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
+    <script src="js/main.js"></script>
+
+    <script src="js/components/ProductDisplay.js"></script>
+    <script src="js/components/ReviewForm.js"></script>
+    <script src="js/components/ReviewList.js"></script>
+
+    <script>
+        const mountedApp = app.mount('#app');
+    </script>
+</body>
+
+</html>
